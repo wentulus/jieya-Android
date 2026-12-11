@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">解压</string>
+
+    <!-- Navigation Destinations -->
+    <string name="nav_gears">齿轮拨片</string>
+    <string name="nav_bubbles">气泡膜</string>
+    <string name="nav_particles">音乐粒子</string>
+    <string name="nav_water">石子摇瓶</string>
+    <string name="nav_about">关于</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- Settings Page -->
+    <string name="settings_title">设置</string>
+    <string name="settings_back">返回</string>
+    <string name="settings_appearance">护眼氛围主题</string>
+    <string name="settings_stereo">立体声空间场</string>
+    <string name="settings_soundscape">环境声</string>
+    <string name="settings_ambient_volume">环境声音量</string>
+    <string name="settings_sleep_timer">睡眠定时</string>
+    <string name="settings_haptics">触感震动反馈</string>
+
+    <!-- Gears Scene -->
+    <string name="gears_delete_zone">拖至此处删除</string>
+    <string name="gears_type">齿轮模式</string>
+    <string name="gears_type_normal">平面齿轮</string>
+    <string name="gears_type_normal_desc">支持正转与倒转双音效</string>
+    <string name="gears_type_spherical">球形齿轮</string>
+    <string name="gears_type_spherical_desc">支持正逆横竖四向独立音效</string>
+    <string name="gears_shake_trigger">晃动触发</string>
+    <string name="gears_shake_trigger_desc">开启后晃动手机可带动齿轮旋转</string>
+    <string name="gears_sound_entry">触发音效与声道</string>
+    <string name="gears_volume">齿轮音量</string>
+    <string name="gears_size">齿轮大小</string>
+    <string name="gears_teeth">齿数</string>
+    <string name="gears_inertia">惯性滑行</string>
+    <string name="gears_sensitivity_range">感应范围</string>
+    <string name="gears_add">添加新齿轮</string>
+    <string name="gears_clear_canvas">清空画布</string>
+    <string name="gears_clear_counts">清除计数</string>
+    <string name="gears_save_preset">保存当前搭配</string>
+    <string name="gears_presets_title">齿轮搭配方案</string>
+    <string name="gears_sound_mode_title">音效模式</string>
+    <string name="gears_channel_mode_title">声道模式</string>
+    <string name="gears_pick_local_sound">从音频库自选短音效</string>
+
+    <!-- Bubbles Scene -->
+    <string name="bubbles_mode">泡泡模式</string>
+    <string name="bubbles_mode_regular">常规模式</string>
+    <string name="bubbles_mode_falling">飘落模式</string>
+    <string name="bubbles_falling_speed">飘落速度</string>
+    <string name="bubbles_reset">换一张新泡泡</string>
+    <string name="bubbles_clear_counts">清除计数</string>
+    <string name="bubbles_size">气泡大小</string>
+    <string name="bubbles_volume">按破音量</string>
+    <string name="bubbles_sound">按破音效</string>
+
+    <!-- Particles Scene -->
+    <string name="particles_timbre">乐器音色</string>
+    <string name="particles_palette">粒子色彩</string>
+    <string name="particles_sharpness">粒子锐度</string>
+    <string name="particles_random_on_stroke">落笔随机</string>
+
+    <!-- Pebbles Bottle Scene -->
+    <string name="water_pebble_count">石子数量</string>
+    <string name="water_sensitivity">感应灵敏度</string>
+    <string name="water_stone_sound">石子互碰音效</string>
+    <string name="water_wall_sound">边界碰撞音效</string>
+
+    <!-- About Page -->
+    <string name="about_title">关于「解压」</string>
+    <string name="about_tagline">触觉、听觉与物理引擎交织的掌心解压空间</string>
+
+    <!-- Achievement Poster -->
+    <string name="poster_title">数据与海报</string>
+    <string name="poster_generate_today">生成今日海报</string>
+    <string name="poster_generate_total">生成总计海报</string>
+    <string name="poster_clear_counts">清除计数</string>
+    <string name="poster_reselect">返回</string>
+    <string name="poster_save">保存图片</string>
+    <string name="poster_share">分享海报</string>
+</resources>

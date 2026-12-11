@@ -1,0 +1,6 @@
+{
+  "name": "解压",
+  "description": "极简沉浸式解压应用，配备可拖动光晕功能球、万向及联动ASMR齿轮、自动补充气泡膜、多音色粒子画布与全屏物理水沙石容器。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
