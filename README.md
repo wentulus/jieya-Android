@@ -17,6 +17,12 @@
 - **护眼氛围主题**：亮色柔光、暗色与纯黑夜间模式可选，夜里使用不刺眼。
 - **立体声空间场与环境声**：可调节环境音量，搭配睡眠定时，安静陪伴入睡。
 
+## 下载安装
+
+- 最新版本：前往 [Releases](https://github.com/wentulus/jieya-Android/releases/latest) 下载签名安装包
+- 当前版本 v1.0：[jieya-v1.0-release.apk](https://github.com/wentulus/jieya-Android/releases/download/v1.0/jieya-v1.0-release.apk)
+- 系统要求：Android 7.0（API 24）及以上，安装包已使用 upload 密钥签名
+
 ## 功能一览
 
 ### 暖阳主页
